@@ -1,0 +1,30 @@
+name: build
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Derle
+        run: |
+          if [ "$RUNNER_OS" = "Windows" ]; then mingw32-make; else make; fi
+
+      - name: Haritalari coz
+        run: |
+          ./build/labirent haritalar/harita1.txt --animasyonsuz --renksiz
+          ./build/labirent haritalar/harita2.txt --animasyonsuz --renksiz
+          # Cikissiz harita 1 ile bitmeli
+          set +e
+          ./build/labirent haritalar/cikissiz.txt --animasyonsuz --renksiz
+          test $? -eq 1
