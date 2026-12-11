@@ -80,7 +80,9 @@ haritalar/       örnek labirentler (biri çıkışsız)
 
 ## Geliştirenler
 
-Abdulsamet Develi ve Ramazan Acar. İlk sürüm bir ders projesi olarak yazıldı.
+[Abdulsamet Develi](https://github.com/AbdulsametDeveli) ve
+[Ramazan Acar](https://github.com/rmzncr). İlk sürüm bir ders projesi olarak yazıldı.
+Birlikte yaptığımız diğer proje: [raylib ile Tetris](https://github.com/rmzncr/NETAP_Tetris_Game).
 Sonradan şu iyileştirmeler yapıldı: Windows'a bağımlılık kaldırıldı, harita
 boyutu ve giriş/çıkış otomatik bulunuyor, harita dışına taşma ve çıkışsız
 labirentte sonsuz döngü hataları giderildi, animasyon titremesiz hale getirildi.
